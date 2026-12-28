@@ -1,5 +1,7 @@
 # CodeWeft · 开发者工具箱
 
+**[用户使用指南](docs/USER_GUIDE.md)** · [整理订单并保留长编号](docs/USER_GUIDE.md#整理订单并保留长编号) · [常见问题](docs/USER_GUIDE.md#常见问题排查)
+
 在本机处理 JSON、YAML、表格和文本，比较差异并转换格式。
 
 ![CodeWeft 界面](docs/preview.png)
